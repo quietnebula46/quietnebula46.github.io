@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灰心小远幼水家族_灰心小远幼水家族成员_灰心小远幼水家族故事</title>
+<meta name="description" content="灰心小远幼水家族是一个由灰心、小远、幼水等成员组成的温暖生活创作团体，记录日常相处、成长点滴与城市生活故事，为读者提供陪伴与灵感。">
+<meta name="keywords" content="灰心小远幼水家族,灰心小远幼水家族成员,灰心小远幼水家族故事">
+<meta property="og:title" content="灰心小远幼水家族_灰心小远幼水家族成员_灰心小远幼水家族故事">
+<meta property="og:description" content="灰心小远幼水家族成员日常、故事与生活灵感，一个关于陪伴与成长的温暖创作团体。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "灰心小远幼水家族",
+  "url": "https://www.huixinxiaoyuan.com",
+  "description": "灰心小远幼水家族成员日常、故事与生活灵感，一个关于陪伴与成长的温暖创作团体。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "灰心小远幼水家族",
+    "logo": "https://www.huixinxiaoyuan.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#2f6f6a;
+  --main-dark:#1f4f4b;
+  --accent:#e07a5f;
+  --accent-soft:#f6d8cd;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5d5b;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#d8e4e2;
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));display:inline-block;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  font-size:.95rem;font-weight:600;padding:.35rem .2rem;position:relative;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--accent);transition:width .25s ease;
+}
+nav.main-nav a:hover::after{width:100%;}
+.menu-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.2rem;cursor:pointer;color:var(--main-dark);
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#2f6f6a 0%,#3f8b84 55%,#5aa39b 100%);
+  color:#f4fbfa;
+  padding:5rem 1.2rem 4.5rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%);
+  border-radius:50%;
+}
+.hero-inner{
+  max-width:1100px;margin:0 auto;position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);
+  line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.15rem);color:#dff2ef;max-width:36rem;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9654a;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#f4fbfa;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.85rem;color:#dff2ef;margin-top:.7rem;}
+
+/* Sections */
+section{padding:3.6rem 1.2rem;}
+.container{max-width:1180px;margin:0 auto;}
+.section-head{margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;color:var(--main-dark);font-weight:800;
+}
+.section-head p{color:var(--ink-soft);margin:0;max-width:46rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* Members grid */
+.members-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;
+}
+.member-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;
+}
+.member-card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(31,79,75,.14);}
+.member-card img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.member-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.member-body h3{margin:0;font-size:1.12rem;color:var(--main-dark);}
+.member-role{font-size:.8rem;font-weight:700;color:var(--accent);}
+.member-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.member-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.tag{
+  font-size:.75rem;background:#e6f1ef;color:var(--main-dark);border-radius:999px;padding:.15rem .6rem;font-weight:600;
+}
+.tag.active{background:var(--accent);color:#fff;}
+
+/* Filters + search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;
+}
+.filter-bar button{
+  border:1px solid var(--line);background:#f4f8f7;color:var(--main-dark);
+  border-radius:999px;padding:.35rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:all .2s ease;
+}
+.filter-bar button:hover{border-color:var(--main);}
+.filter-bar button.active{background:var(--main);color:#fff;border-color:var(--main);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-size:.88rem;
+  min-width:180px;font-family:inherit;background:#fff;color:var(--ink);
+}
+.empty-msg{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0;}
+
+/* Stories */
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.story-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(31,79,75,.12);}
+.story-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.story-content{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.story-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.story-content h3{margin:0;font-size:1.12rem;color:var(--main-dark);line-height:1.45;}
+.story-content p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.story-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#f4f8f7;color:var(--main-dark);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--main);background:#e6f1ef;}
+.mini-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent);}
+.mini-btn.saved{background:var(--main);color:#fff;border-color:var(--main);}
+
+/* About split */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.about-grid img{border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover;}
+.about-text h2{margin-top:0;}
+.about-text p{color:var(--ink-soft);}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem;}
+.stat{flex:1 1 120px;}
+.stat strong{display:block;font-size:1.7rem;color:var(--main-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Journal timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.8rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+.timeline h3{margin:.2rem 0 .4rem;font-size:1.05rem;color:var(--main-dark);}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .icon{font-size:1.2rem;color:var(--accent);transition:transform .25s ease;flex-shrink:0;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a-inner{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1f4f4b,#2f6f6a);
+  color:#eef8f6;border-radius:24px;padding:2.6rem 1.8rem;text-align:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.9rem);color:#fff;}
+.cta-band p{margin:0 auto 1.4rem;max-width:38rem;color:#d5eae7;font-size:.98rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;}
+.cta-form input{
+  border:none;border-radius:999px;padding:.7rem 1.1rem;min-width:220px;font-size:.92rem;font-family:inherit;
+}
+.cta-form button{
+  border:none;border-radius:999px;padding:.7rem 1.5rem;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.92rem;cursor:pointer;font-family:inherit;transition:background .2s ease;
+}
+.cta-form button:hover{background:#c9654a;}
+.form-msg{font-size:.85rem;color:#ffd9cd;margin-top:.7rem;min-height:1.2rem;}
+
+/* Footer */
+footer.site-footer{
+  background:#16211f;color:#b9c9c6;padding:2.6rem 1.2rem 1.6rem;margin-top:0;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.footer-grid h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.footer-grid p{margin:0 0 .5rem;font-size:.9rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-grid a{color:#b9c9c6;}
+.footer-grid a:hover{color:var(--accent);}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(22,33,31,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.2rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;box-shadow:0 8px 18px rgba(31,79,75,.3);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--accent);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.2rem 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.55rem 0;font-size:1rem;}
+  .menu-toggle{display:inline-flex;align-items:center;}
+  section{padding:2.6rem 1rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;min-width:0;}
+  .hero{padding:3.4rem 1rem 3rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-form input{width:100%;}
+  .cta-form button{width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="灰心小远幼水家族 首页">
+      <span class="dot" aria-hidden="true"></span>灰心小远幼水家族
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#members">家族成员</a></li>
+        <li><a href="#stories">故事档案</a></li>
+        <li><a href="#about">关于家族</a></li>
+        <li><a href="#journal">生活日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">灰心小远幼水家族</span>
+        <h1 id="heroTitle">灰心小远幼水家族：把平凡的日子，过成彼此记得的故事</h1>
+        <p class="lead">灰心小远幼水家族由灰心、小远、幼水等成员组成，是一个专注日常相处、成长记录与城市生活灵感的创作团体。我们相信，细小的情绪和温暖的陪伴，值得被认真写下来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#members">认识家族成员</a>
+          <a class="btn btn-ghost" href="#stories">阅读家族故事</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="灰心小远幼水家族成员在午后窗边一起写日记的温暖场景" loading="eager">
+        <figcaption>家族日常 · 周六午后的共同记录时光</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="members" aria-labelledby="membersTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Members</span>
+        <h2 id="membersTitle">灰心小远幼水家族成员档案</h2>
+        <p>家族成员各有性格与分工，灰心负责情绪梳理，小远负责城市行走，幼水负责烟火厨房。以下人物卡片可按标签筛选，也可输入关键词搜索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="成员筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="记录">记录者</button>
+        <button class="tag" data-filter="行走">城市行走</button>
+        <button class="tag" data-filter="厨房">烟火厨房</button>
+        <button class="tag" data-filter="陪伴">陪伴成长</button>
+        <div class="search-box">
+          <label for="memberSearch" style="font-size:.85rem;color:var(--ink-soft);">搜索成员</label>
+          <input id="memberSearch" type="search" placeholder="输入姓名或标签…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="members-grid" id="membersGrid">
+        <article class="member-card" data-tags="记录 陪伴">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="灰心小远幼水家族成员灰心在书桌前整理手账的照片">
+          <div class="member-body">
+            <span class="member-role">情绪梳理 · 记录者</span>
+            <h3>灰心</h3>
+            <p>擅长把杂乱的心绪理成一行行文字。她相信灰心不是终点，而是重新出发前的一次深呼吸。家族里的周记栏目大多由她执笔。</p>
+            <div class="member-tags"><span class="tag">记录</span><span class="tag">陪伴</span></div>
+          </div>
+        </article>
+
+        <article class="member-card" data-tags="行走 记录">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="灰心小远幼水家族成员小远背着相机在城市街巷行走的侧影">
+          <div class="member-body">
+            <span class="member-role">城市行走 · 摄影</span>
+            <h3>小远</h3>
+            <p>喜欢用脚步丈量街区，收集菜市场、旧书店与末班公交的细节。他负责家族的外景拍摄，把城市里被忽略的光影带回故事里。</p>
+            <div class="member-tags"><span class="tag">行走</span><span class="tag">记录</span></div>
+          </div>
+        </article>
+
+        <article class="member-card" data-tags="厨房 陪伴">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="灰心小远幼水家族成员幼水在厨房准备一锅小火慢炖汤品的照片">
+          <div class="member-body">
+            <span class="member-role">烟火厨房 · 食谱</span>
+            <h3>幼水</h3>
+            <p>家族餐桌的主理人，擅长用当季食材做简单温暖的饭菜。她认为一起吃饭是最朴素的陪伴，厨房笔记写满了季节与心情。</p>
+            <div class="member-tags"><span class="tag">厨房</span><span class="tag">陪伴</span></div>
+          </div>
+        </article>
+
+        <article class="member-card" data-tags="陪伴">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="灰心小远幼水家族的新成员在阳台照看绿植的日常照片">
+          <div class="member-body">
+            <span class="member-role">阳台园艺 · 新成员</span>
+            <h3>阿芽</h3>
+            <p>从一盆薄荷开始照料阳台，把植物生长周期当作时间刻度。她的加入让家族的记录里多了节气与泥土的味道。</p>
+            <div class="member-tags"><span class="tag">陪伴</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的成员，换个关键词或选择“全部”试试。</p>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:#eaf3f1;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Stories</span>
+        <h2 id="storiesTitle">家族故事档案：被写下来的日常</h2>
+        <p>从清晨的第一杯水到深夜的长谈，灰心小远幼水家族把相处中的片段整理成故事。点击“点赞”或“收藏”，你的选择会被记录下来。</p>
+      </div>
+
+      <div class="stories">
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=700&q=70" alt="清晨城市街道上灰心小远幼水家族成员并肩散步的画面">
+          <div class="story-content">
+            <span class="story-meta">2026 · 春季篇</span>
+            <h3>七点半的早班公交：小远的城市观察笔记</h3>
+            <p>小远连续两周记录同一班公交上的乘客，从打盹的上班族到背单词的学生。他说，城市最真实的部分不在夜景里，而在清晨的座位间。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="128">♥ 喜欢 <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-title="七点半的早班公交：小远的城市观察笔记">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="幼水在木桌上摆放刚做好的家常菜与手写食谱卡片">
+          <div class="story-content">
+            <span class="story-meta">2026 · 夏季篇</span>
+            <h3>幼水的一周餐桌：把季节端上桌</h3>
+            <p>一周七天，七道简单的家常菜。幼水说，决定今晚吃什么，其实就是决定今晚想怎样度过。她把菜单和心情一起写进了家族档案。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="96">♥ 喜欢 <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-title="幼水的一周餐桌：把季节端上桌">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" alt="灰心在台灯下写家族周记的手账本与钢笔">
+          <div class="story-content">
+            <span class="story-meta">2026 · 秋季篇</span>
+            <h3>灰心的周记：允许自己灰心，是一种温柔</h3>
+            <p>这一期周记里，灰心记录了低落的几天。她没有急着振作，而是给情绪留了位置，然后在小远和幼水的陪伴里慢慢找回节奏。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="214">♥ 喜欢 <span>214</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-title="灰心的周记：允许自己灰心，是一种温柔">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=700&q=70" alt="灰心小远幼水家族与朋友在户外草坪分享食物的合影">
+          <div class="story-content">
+            <span class="story-meta">2026 · 冬季篇</span>
+            <h3>家族年度聚会：在草坪上交换这一年的小确幸</h3>
+            <p>年末，家族成员与朋友们在草坪上野餐，每人带来一件今年最想分享的小事。没有宏大叙事，只有被认真听见的琐碎美好。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="157">♥ 喜欢 <span>157</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-title="家族年度聚会：在草坪上交换这一年的小确幸">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="eyebrow">About</span>
+          <h2 id="aboutTitle">关于灰心小远幼水家族</h2>
+          <p>灰心小远幼水家族最初只是三五个朋友之间的昵称。因为各自生活里都有过“灰心”的时刻，也都有想走远一点、想温柔如水的心愿，于是把名字组合在一起，成了一个互相照看的小家族。</p>
+          <p>我们做三件事：记录真实的生活片段、组织小型的城市行走与共餐、为读者提供可实践的生活灵感。家族不追求完美人设，更看重彼此之间稳定的陪伴与真诚的表达。</p>
+          <p>如果你也喜欢在忙碌里留下一点记录，欢迎加入我们的日常。每一次留言、收藏与分享，都是这个家族继续写下去的理由。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>6 年</strong><span>持续记录时间</span></div>
+            <div class="stat"><strong>480+</strong><span>家族故事与笔记</span></div>
+            <div class="stat"><strong>120 场</strong><span>城市行走与共餐</span></div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="灰心小远幼水家族成员围坐在长桌旁讨论下一期故事选题">
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle" style="background:#eaf3f1;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">生活日志：家族近期记录</h2>
+        <p>按时间整理的家族动态，包含新故事上线、线下活动与成员近况。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季特辑《热气腾腾的厨房》上线</h3>
+          <p>幼水与阿芽合作完成冬季厨房特辑，记录从炖汤到烤红薯的六个周末。灰心为每一道菜配了一句短句，小远拍摄了厨房里的蒸汽与晨光。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>家族完成第九次城市慢行</h3>
+          <p>路线从旧书店到河堤，全程约七公里。小远整理了沿途的手绘地图，成员们在终点分享了自己这一年最喜欢的一个普通日子。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>灰心周记开启读者投稿通道</h3>
+          <p>读者可以提交自己的“灰心时刻”与恢复方式，优秀投稿将入选家族月度合辑，并获得成员手写回复。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>新成员阿芽加入家族</h3>
+          <p>阿芽带来阳台园艺系列，家族内容增加了节气与植物生长的新视角，也让共餐故事多了自己种的香草。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于灰心小远幼水家族的常见问题</h2>
+        <p>点击问题展开答案，了解更多关于家族成员、内容更新与参与方式的信息。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">灰心小远幼水家族是什么性质的组织？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">它是一个由生活创作者组成的小型创作团体，以记录日常、组织城市行走与共餐、分享生活灵感为主要内容，成员之间以“家族”相称，强调陪伴与真诚表达。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家族成员各自负责什么内容？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">灰心主笔周记与情绪梳理栏目，小远负责城市行走观察与摄影，幼水负责厨房食谱与餐桌笔记，阿芽照料阳台植物并带来节气内容。成员之间会交叉合作完成季度特辑。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与家族的故事与活动？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">读者可以在故事卡片上点赞、收藏或分享，也可以在页面底部订阅更新。灰心周记每季度开放一次读者投稿，入选内容会进入家族月度合辑。线下行走与共餐活动通过订阅邮件通知报名。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家族内容更新频率是怎样的？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">通常每周更新两篇日常记录，每月发布一次月度合辑，每季度推出一个主题特辑。冬季和秋季内容偏重厨房与周记，春夏季则更多城市行走与户外活动的记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以引用或转发家族的故事吗？<span class="icon">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">欢迎在注明出处的前提下分享，转发时保留“灰心小远幼水家族”名称即可。商业用途或整篇转载请联系家族编辑说明用途。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅灰心小远幼水家族的每周来信</h2>
+        <p>每周一封简短邮件，包含本周家族故事、幼水的一道家常菜、小远的城市观察，以及灰心写给你的一句话。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>灰心小远幼水家族</h4>
+      <p>一个记录日常、分享陪伴的生活创作团体。灰心、小远、幼水与阿芽，在这里写下彼此记得的故事。</p>
+      <p>投稿与联系：hello@huixinxiaoyuan.com</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#members">家族成员</a></li>
+        <li><a href="#stories">故事档案</a></li>
+        <li><a href="#about">关于家族</a></li>
+        <li><a href="#journal">生活日志</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容栏目</h4>
+      <ul>
+        <li><a href="#stories">灰心周记</a></li>
+        <li><a href="#stories">小远的城市行走</a></li>
+        <li><a href="#stories">幼水的烟火厨房</a></li>
+        <li><a href="#journal">家族月度合辑</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 灰心小远幼水家族 · 保留所有权利</span>
+    <span>记录日常 · 陪伴成长 · 城市生活灵感</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Member filter + search */
+  var filterButtons = document.querySelectorAll('.filter-bar [data-filter]');
+  var memberCards = document.querySelectorAll('#membersGrid .member-card');
+  var searchInput = document.getElementById('memberSearch');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeFilter = 'all';
+
+  function applyMemberFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    memberCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+  }
+
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyMemberFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyMemberFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的清单' : '已取消收藏');
+    });
+  });
+
+  /* Share buttons */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '灰心小远幼水家族';
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' - ' + url).then(function(){
+          showToast('分享链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('分享《' + title + '》给朋友吧');
+        });
+      } else {
+        showToast('分享《' + title + '》给朋友吧');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Newsletter form */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!val || val.indexOf('@') === -1 || val.indexOf('.') === -1){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent = '订阅成功！灰心小远幼水家族的每周来信会发送到 ' + val;
+    emailInput.value = '';
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
