@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小处幼zai_小处幼zai品牌官网_小处幼zai成长陪伴与生活方式</title>
+<meta name="description" content="小处幼zai品牌官方网站，专注儿童成长陪伴与日常生活方式内容，提供成长手记、陪伴指南、精选好物与社区故事，记录每一个温暖的小处时光。">
+<meta name="keywords" content="小处幼zai,成长陪伴,儿童生活方式,亲子手记,小处时光">
+<meta name="theme-color" content="#3a6ea5">
+<link rel="canonical" href="https://www.xiaochuyouzai.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "小处幼zai",
+  "url": "https://www.xiaochuyouzai.example/",
+  "description": "小处幼zai是关注儿童成长陪伴与日常生活方式的品牌，记录每一个温暖的小处时光。",
+  "slogan": "在细小处，陪他慢慢长大",
+  "foundingDate": "2018-05-20",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.xiaochuyouzai.example/about",
+    "https://www.xiaochuyouzai.example/stories"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#3a6ea5;
+    --brand-deep:#274b73;
+    --brand-soft:#e6eef8;
+    --accent:#e08a3c;
+    --accent-soft:#fdf0e2;
+    --ink:#22303f;
+    --ink-2:#50606f;
+    --line:#d8e2ec;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(34,48,63,.08);
+    --shadow-hover:0 14px 34px rgba(34,48,63,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.7em 1.6em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+    border:1px solid var(--brand);cursor:pointer;transition:.25s;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-deep);border-color:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn.ghost{background:transparent;color:var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+  /* 头部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft);}
+  .nav ul.menu{display:flex;gap:.35rem;align-items:center;}
+  .nav ul.menu a{
+    display:block;padding:.45em .8em;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+    transition:.2s;font-weight:500;
+  }
+  .nav ul.menu a:hover,.nav ul.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav .actions{display:flex;gap:.5rem;align-items:center;}
+  .nav .actions .btn{padding:.5em 1.1em;font-size:.88rem;}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;}
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:4px 0;transition:.3s;border-radius:2px;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:radial-gradient(1200px 500px at 80% -10%,var(--brand-soft),transparent 60%),
+               linear-gradient(160deg,#eef4fb 0%,#f6f9fc 60%,#fdf3e8 100%);
+    padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5em;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:.35em .9em;border-radius:999px;box-shadow:var(--shadow);}
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+  .hero h1{
+    font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.25;margin:.9rem 0 1rem;
+    color:var(--brand-deep);letter-spacing:.5px;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);border-bottom:4px solid var(--accent-soft);}
+  .hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.5vw,1.1rem);max-width:34em;}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-hover);background:#fff;}
+  .hero-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .6s;}
+  .hero-figure:hover img{transform:scale(1.04);}
+  .hero-badge{
+    position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);
+    border-radius:12px;padding:.6rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+    box-shadow:var(--shadow);display:flex;gap:.5rem;align-items:center;
+  }
+  .hero-badge b{color:var(--accent);font-size:1.1rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+  .hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand);}
+  .hero-stats div span{font-size:.84rem;color:var(--ink-2);}
+
+  section{padding:clamp(2.4rem,5vw,4rem) 0;}
+  .sec-head{max-width:44em;margin:0 auto clamp(1.4rem,3vw,2.4rem);text-align:center;}
+  .sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.18em;}
+  .sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--brand-deep);margin:.4rem 0 .6rem;line-height:1.35;}
+  .sec-head p{color:var(--ink-2);font-size:.98rem;}
+
+  /* 关于 */
+  .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d5e8;}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+  }
+  .card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.5rem;}
+  .card p{color:var(--ink-2);font-size:.93rem;}
+
+  /* 成长手记 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.45em 1.15em;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(58,110,165,.3);}
+  .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .note{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;
+  }
+  .note:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .note .thumb{position:relative;overflow:hidden;}
+  .note .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .note:hover .thumb img{transform:scale(1.06);}
+  .note .tag{
+    position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);
+    color:var(--brand-deep);font-size:.76rem;font-weight:700;padding:.25em .75em;border-radius:999px;
+  }
+  .note .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .note h3{font-size:1.02rem;color:var(--brand-deep);line-height:1.45;}
+  .note p{font-size:.88rem;color:var(--ink-2);flex:1;}
+  .note .foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.4rem;}
+  .like-btn{
+    background:none;border:none;cursor:pointer;color:var(--ink-2);font-size:.85rem;
+    display:inline-flex;align-items:center;gap:.3em;transition:.2s;font-weight:600;padding:.2em .4em;border-radius:8px;
+  }
+  .like-btn:hover{background:var(--accent-soft);color:var(--accent);}
+  .like-btn.liked{color:var(--accent);}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+  /* 陪伴指南 FAQ */
+  .guide{background:linear-gradient(180deg,#f6f9fc,#eef4fb);}
+  .faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .25s;}
+  .faq-item:hover{box-shadow:var(--shadow);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q .mark{transition:transform .3s;color:var(--accent);font-size:1.2rem;flex:none;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .faq-a p{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem;}
+
+  /* 精选好物 */
+  .goods{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .good{
+    background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    overflow:hidden;box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;
+  }
+  .good:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .good img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+  .good .body{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+  .good h3{font-size:.98rem;color:var(--brand-deep);}
+  .good p{font-size:.84rem;color:var(--ink-2);flex:1;}
+  .good .row{display:flex;justify-content:space-between;align-items:center;margin-top:.3rem;}
+  .price{color:var(--accent);font-weight:800;font-size:1rem;}
+  .fav-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+    font-size:.8rem;padding:.3em .8em;border-radius:999px;transition:.2s;font-weight:600;
+  }
+  .fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .fav-btn.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+
+  /* 社区故事 */
+  .stories{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:stretch;}
+  .story-main{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .story-main img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .story-main .body{padding:1.4rem 1.5rem 1.5rem;}
+  .story-main h3{font-size:1.25rem;color:var(--brand-deep);margin-bottom:.6rem;}
+  .story-main p{color:var(--ink-2);font-size:.94rem;}
+  .story-main .meta{margin-top:1rem;font-size:.82rem;color:var(--ink-2);display:flex;gap:1rem;flex-wrap:wrap;align-items:center;}
+  .story-side{display:flex;flex-direction:column;gap:1rem;}
+  .story-mini{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+    box-shadow:var(--shadow);transition:.25s;display:flex;gap:.9rem;align-items:center;cursor:pointer;
+  }
+  .story-mini:hover{transform:translateX(4px);border-color:#c3d5e8;box-shadow:var(--shadow-hover);}
+  .story-mini img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none;}
+  .story-mini h4{font-size:.95rem;color:var(--brand-deep);margin-bottom:.2rem;}
+  .story-mini span{font-size:.8rem;color:var(--ink-2);}
+
+  /* 评论 + 点赞 */
+  .community-tools{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem;}
+  .tool-card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.4rem;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:.9rem;min-width:220px;
+  }
+  .tool-card .num{font-size:1.4rem;font-weight:800;color:var(--brand);min-width:2.2em;}
+  .tool-card button{border:none;background:var(--brand-soft);color:var(--brand-deep);font-weight:700;border-radius:999px;padding:.45em 1em;cursor:pointer;transition:.2s;font-size:.86rem;}
+  .tool-card button:hover{background:var(--brand);color:#fff;}
+  .tool-card button.on{background:var(--accent);color:#fff;}
+
+  /* 页脚 */
+  footer.site{background:var(--brand-deep);color:#dce8f4;padding:3rem 0 1.6rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  .foot-grid h4{font-size:1rem;color:#fff;margin-bottom:.9rem;letter-spacing:.5px;}
+  .foot-grid p,.foot-grid a{font-size:.88rem;color:#c6d8ea;line-height:2;}
+  .foot-grid a:hover{color:#fff;text-decoration:underline;}
+  .foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#a9c1d8;}
+  .copy-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;padding:.35em .9em;border-radius:999px;cursor:pointer;font-size:.8rem;transition:.2s;}
+  .copy-btn:hover{background:rgba(255,255,255,.22);}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(58,110,165,.4);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:100;
+    background:rgba(34,48,63,.94);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 媒体查询 */
+  @media (max-width:1024px){
+    .about-grid{grid-template-columns:repeat(2,1fr);}
+    .notes{grid-template-columns:repeat(2,1fr);}
+    .goods{grid-template-columns:repeat(2,1fr);}
+    .stories{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    .nav ul.menu{
+      position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;
+      box-shadow:0 12px 24px rgba(34,48,63,.1);
+    }
+    .nav ul.menu.open{display:flex;}
+    .nav ul.menu a{padding:.7em 1em;}
+    .nav .actions .btn{display:none;}
+    .hero-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .notes{grid-template-columns:1fr;}
+    .goods{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+  }
+  @media (max-width:480px){
+    .goods{grid-template-columns:1fr;}
+    .hero-stats div strong{font-size:1.2rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="小处幼zai 首页"><span class="dot"></span>小处幼zai</a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#notes">成长手记</a></li>
+        <li><a href="#guide">陪伴指南</a></li>
+        <li><a href="#goods">精选好物</a></li>
+        <li><a href="#stories">社区故事</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <a href="#stories" class="btn">加入小处社区</a>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>小处幼zai · 品牌官网</span>
+        <h1 id="hero-title">在细小处，<em>陪他慢慢长大</em></h1>
+        <p class="lead">小处幼zai 是一个关注儿童成长陪伴与日常生活的品牌。我们相信，真正影响孩子的，往往不是宏大的安排，而是每天发生在小处的对话、游戏与陪伴。这里记录成长手记、分享陪伴方法、精选温柔好物，也收藏每一个家庭的真实瞬间。</p>
+        <div class="cta">
+          <a href="#notes" class="btn">阅读本期成长手记</a>
+          <a href="#guide" class="btn ghost">查看陪伴指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 年</strong><span>持续陪伴记录</span></div>
+          <div><strong>1260+</strong><span>家庭成长手记</span></div>
+          <div><strong>38 城</strong><span>社区共读足迹</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=80" alt="小处幼zai 记录家长与孩子在午后一起阅读与游戏的温暖小处时光" width="1000" height="800" loading="eager">
+        <figcaption class="hero-badge"><b>小处时光</b> 今日已记录 24 个瞬间</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">OUR PHILOSOPHY</div>
+        <h2 id="about-title">小处幼zai 的三件小事</h2>
+        <p>我们把品牌理念拆成三件可以每天做到的小事：看见、回应、记录。它们不宏大，却组成了孩子成长中最稳定的底色。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">见</div>
+          <h3>看见细小变化</h3>
+          <p>孩子第一次自己系好鞋带、第一次主动说谢谢，这些变化常常一闪而过。小处幼zai 提醒我们放慢一点，把注意力还给眼前这个正在长大的人。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">应</div>
+          <h3>回应真实情绪</h3>
+          <p>哭闹与沉默都不是问题本身。小处幼zai 的陪伴方法强调先回应情绪、再处理事情，让孩子在被理解的安全感里，慢慢学会表达自己。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>记录小处时光</h3>
+          <p>一段语音、一张照片、一句童言，都值得被留下。小处幼zai 提供轻量的记录方式，让家庭在多年以后仍能翻到那些温暖的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长手记 -->
+  <section id="notes" aria-labelledby="notes-title" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GROWING NOTES</div>
+        <h2 id="notes-title">成长手记 · 本期精选</h2>
+        <p>由小处幼zai 编辑部与社区家庭共同整理，从饮食、睡眠、情绪到游戏，记录可被实践的小处方法。点击标签可筛选你关注的主题。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="手记标签筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="情绪">情绪陪伴</button>
+        <button class="chip" data-cat="生活">生活自理</button>
+        <button class="chip" data-cat="阅读">亲子阅读</button>
+        <button class="chip" data-cat="户外">户外探索</button>
+      </div>
+
+      <div class="notes" id="notesGrid">
+        <article class="note" data-cat="情绪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=800&q=80" alt="孩子靠在家长肩膀上诉说情绪的小处幼zai 情绪陪伴场景" loading="lazy" width="800" height="500">
+            <span class="tag">情绪陪伴</span>
+          </div>
+          <div class="body">
+            <h3>先接住情绪，再解决问题</h3>
+            <p>当孩子因为搭不好积木而哭，小处幼zai 建议先蹲下来说一句“我看到你很着急”。被看见的情绪，才会慢慢降落。</p>
+            <div class="foot">
+              <span>2026-11-28 · 编辑 林知</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=800&q=80" alt="孩子自己整理小鞋子与衣物的生活自理练习场景" loading="lazy" width="800" height="500">
+            <span class="tag">生活自理</span>
+          </div>
+          <div class="body">
+            <h3>把穿衣变成一场小游戏</h3>
+            <p>小处幼zai 的“三步穿衣法”：先找袖口、再钻山洞、最后扣大门。把日常流程游戏化，孩子会更愿意自己来。</p>
+            <div class="foot">
+              <span>2026-11-22 · 编辑 周禾</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="阅读">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="睡前亲子共读绘本的小处幼zai 阅读时光" loading="lazy" width="800" height="500">
+            <span class="tag">亲子阅读</span>
+          </div>
+          <div class="body">
+            <h3>睡前十分钟，读一本慢书</h3>
+            <p>不追求读完，而是读慢。小处幼zai 建议每次只读两三页，停下来问问孩子“你猜他接下来会做什么”。</p>
+            <div class="foot">
+              <span>2026-11-16 · 编辑 林知</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="户外">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=800&q=80" alt="孩子在公园里观察树叶与昆虫的小处幼zai 户外探索场景" loading="lazy" width="800" height="500">
+            <span class="tag">户外探索</span>
+          </div>
+          <div class="body">
+            <h3>在公园里上一堂自然课</h3>
+            <p>捡三片不同的叶子、听两种鸟叫、找一处影子。小处幼zai 的户外清单不复杂，却能让一次散步变得有收获。</p>
+            <div class="foot">
+              <span>2026-11-09 · 编辑 周禾</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">84</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="情绪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=80" alt="家长蹲下来与孩子平视沟通的小处幼zai 情绪回应画面" loading="lazy" width="800" height="500">
+            <span class="tag">情绪陪伴</span>
+          </div>
+          <div class="body">
+            <h3>蹲下来，和他一样高</h3>
+            <p>身高的差距会放大压迫感。小处幼zai 发现，蹲下平视说话，孩子更愿意把心里的话讲出来。</p>
+            <div class="foot">
+              <span>2026-11-03 · 编辑 林知</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">205</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80" alt="孩子参与准备简单餐食的小处幼zai 生活实践场景" loading="lazy" width="800" height="500">
+            <span class="tag">生活自理</span>
+          </div>
+          <div class="body">
+            <h3>一起做一顿简单的早餐</h3>
+            <p>洗水果、摆餐具、数鸡蛋，厨房是很好的生活课堂。小处幼zai 建议从安全的步骤开始，让孩子成为参与者。</p>
+            <div class="foot">
+              <span>2026-10-27 · 编辑 周禾</span>
+              <button class="like-btn" data-like aria-label="为这篇手记点赞">♥ <span class="cnt">112</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">该主题下暂无手记，看看其他标签吧。</p>
+    </div>
+  </section>
+
+  <!-- 陪伴指南 FAQ -->
+  <section id="guide" class="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GUIDE</div>
+        <h2 id="guide-title">陪伴指南 · 常见问题</h2>
+        <p>来自小处幼zai 社区的高频提问，我们把它们整理成可展开的答案。愿这些经验，能让你在某个手足无措的瞬间松一口气。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子情绪来得快，家长先做什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先保证安全，再处理情绪。小处幼zai 建议按下自己的节奏，深呼吸一次，用一句描述感受的话开场，例如“你现在很生气”。不急着讲道理，等情绪下降再讨论怎么做。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天陪伴时间不多，怎样更有效？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>质量比时长更重要。小处幼zai 推荐“十分钟专注块”：手机静音，完全跟随孩子的玩法，不指导、不评价。稳定的短陪伴，比偶尔的长陪伴更容易被记住。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何开始记录孩子的成长？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从一个最小动作开始：每天记一句童言，或每周拍一张同角度的照片。小处幼zai 的记录理念是轻量、持续、可回看，不必追求完整，只要真实。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亲子阅读总是读不完怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>读不完是正常的。小处幼zai 建议允许孩子随时发问、随时停下，把书当成聊天的起点。重复读同一页，也是孩子在建立安全感与理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">户外探索需要准备什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一双好走的鞋、一瓶水、一个小袋子就够了。小处幼zai 的户外原则是少带玩具、多留空白，让孩子自己发现想观察的东西。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选好物 -->
+  <section id="goods" aria-labelledby="goods-title" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SELECTED</div>
+        <h2 id="goods-title">小处幼zai 精选好物</h2>
+        <p>我们只挑选真正被家庭用起来的东西：耐用的、安全的、能陪孩子多走一段路的。点击收藏，把喜欢的小物先放进清单。</p>
+      </div>
+      <div class="goods">
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=80" alt="小处幼zai 精选亲子共读绘本套装" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>慢读绘本套装</h3>
+            <p>六册低饱和插画绘本，适合睡前十分钟慢慢读。</p>
+            <div class="row"><span class="price">￥128</span><button class="fav-btn" data-fav aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=80" alt="小处幼zai 精选儿童柔软毛毯" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>云朵午睡毯</h3>
+            <p>轻软亲肤的午睡毯，收纳方便，适合幼儿园与居家。</p>
+            <div class="row"><span class="price">￥89</span><button class="fav-btn" data-fav aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" alt="小处幼zai 精选儿童户外观察小工具" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>自然观察小包</h3>
+            <p>放大镜、收集袋与记录卡，鼓励孩子在公园里发现细节。</p>
+            <div class="row"><span class="price">￥69</span><button class="fav-btn" data-fav aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80" alt="小处幼zai 精选亲子手账记录本" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>小处手账本</h3>
+            <p>每周一页的轻量记录本，留住童言与日常的小变化。</p>
+            <div class="row"><span class="price">￥45</span><button class="fav-btn" data-fav aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区故事 -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">COMMUNITY</div>
+        <h2 id="stories-title">社区故事 · 来自小处的声音</h2>
+        <p>这些故事来自不同城市、不同年龄的家庭。他们用自己的方式诠释小处幼zai：不必完美，只要在场。</p>
+      </div>
+      <div class="stories">
+        <article class="story-main">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80" alt="小处幼zai 社区家庭在周末共读活动中分享成长故事" loading="lazy" width="900" height="506">
+          <div class="body">
+            <h3>一个爸爸的记录本：365 句童言</h3>
+            <p>杭州的陈先生用一整年，把女儿每天说的一句童言写进小处手账本。他说，最开始只是想留个纪念，后来发现，记录让他更认真地听孩子说话。小处幼zai 把这本手账扫描成电子版，在社区里与更多家庭分享。</p>
+            <div class="meta">
+              <span>2026-12-01</span><span>杭州 · 社区共读</span><span>阅读 3.2 万</span>
+            </div>
+          </div>
+        </article>
+        <div class="story-side">
+          <div class="story-mini" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=200&q=80" alt="小处幼zai 社区家长分享情绪陪伴经验" loading="lazy" width="200" height="200">
+            <div><h4>从“别哭了”到“我陪你”</h4><span>成都 · 情绪陪伴小组</span></div>
+          </div>
+          <div class="story-mini" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=200&q=80" alt="小处幼zai 社区家庭分享生活自理练习" loading="lazy" width="200" height="200">
+            <div><h4>三岁半，自己穿好第一双鞋</h4><span>南京 · 生活自理打卡</span></div>
+          </div>
+          <div class="story-mini" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=200&q=80" alt="小处幼zai 社区家庭在户外探索中记录自然" loading="lazy" width="200" height="200">
+            <div><h4>每周一次，去公园找秋天</h4><span>北京 · 户外探索小队</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="community-tools">
+        <div class="tool-card">
+          <span class="num" id="likeTotal">791</span>
+          <div><div style="font-weight:700;color:var(--brand-deep);font-size:.92rem;">本期手记共鸣</div><button id="likeAll" aria-pressed="false">为小处点个赞</button></div>
+        </div>
+        <div class="tool-card">
+          <span class="num" id="favTotal">0</span>
+          <div><div style="font-weight:700;color:var(--brand-deep);font-size:.92rem;">我的收藏清单</div><button id="favCountBtn" aria-pressed="true" disabled style="cursor:default;">已同步</button></div>
+        </div>
+        <div class="tool-card">
+          <span class="num">38</span>
+          <div><div style="font-weight:700;color:var(--brand-deep);font-size:.92rem;">城市共读足迹</div><a href="#notes" class="btn ghost" style="font-size:.82rem;padding:.4em 1em;">查看手记</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="dot"></span>小处幼zai</a>
+        <p>在细小处，陪他慢慢长大。小处幼zai 关注儿童成长陪伴与日常生活方式，记录每一个温暖的小处时光。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <p><a href="#about">品牌理念</a></p>
+        <p><a href="#notes">成长手记</a></p>
+        <p><a href="#stories">社区故事</a></p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <p><a href="#guide">陪伴指南</a></p>
+        <p><a href="#goods">精选好物</a></p>
+        <p><a href="#notes">手记标签</a></p>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <p>hi@xiaochuyouzai.example</p>
+        <p>每周一至周五 09:30–18:00</p>
+        <p><button class="copy-btn" id="copyLink">复制官网链接</button></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2018–2026 小处幼zai 品牌官网 · 保留所有权利</span>
+      <span>关键词：小处幼zai · 成长陪伴 · 亲子手记</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var notes = document.querySelectorAll('.note');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var visible = 0;
+      notes.forEach(function(note){
+        var match = (cat === 'all' || note.getAttribute('data-cat') === cat);
+        note.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  // 点赞数字变化
+  var likeTotal = document.getElementById('likeTotal');
+  var totalBase = parseInt(likeTotal.textContent, 10);
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      if(btn.classList.contains('liked')){
+        cnt.textContent = n - 1;
+        totalBase -= 1;
+        btn.classList.remove('liked');
+      } else {
+        cnt.textContent = n + 1;
+        totalBase += 1;
+        btn.classList.add('liked');
+      }
+      likeTotal.textContent = totalBase;
+    });
+  });
+
+  // 一键共鸣
+  var likeAll = document.getElementById('likeAll');
+  likeAll.addEventListener('click', function(){
+    var on = likeAll.classList.toggle('on');
+    likeAll.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeAll.textContent = on ? '谢谢你的共鸣 ♥' : '为小处点个赞';
+    if(on) showToast('已为小处幼zai 送上共鸣');
+  });
+
+  // 收藏状态切换
+  var favTotalEl = document.getElementById('favTotal');
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      var current = parseInt(favTotalEl.textContent, 10);
+      favTotalEl.textContent = active ? current + 1 : Math.max(0, current - 1);
+      showToast(active ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 复制链接 Toast
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = 'https://www.xiaochuyouzai.example/';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制');
+      }).catch(function(){
+        showToast('链接：' + url);
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // 社区故事分享提示
+  document.querySelectorAll('.story-mini').forEach(function(card){
+    card.addEventListener('click', function(){
+      var title = card.querySelector('h4').textContent;
+      showToast('已打开《' + title + '》的分享卡片');
+    });
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        card.click();
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
